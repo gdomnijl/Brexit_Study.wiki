@@ -10,3 +10,8 @@
 * Age left education
 * Highest qualification ( in addition to Highest Level of Education, the difference? )
 
+
+# Feb 14 2018 Tue
+## Questions:
+* How can we more meaningfully group Country of Origin? 
+* EuRefVote for Wave 5? 
