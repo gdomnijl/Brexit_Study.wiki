@@ -1,17 +1,28 @@
 # Thursday February 22nd
 
 Rural urban areas
+
 Foreign born
+
 Which section of the waves
+
 Data imputation to deal with 
+
 Rescue the people who are migrants, political participation is a proxy for assimilation
+
 When you vote, you become a member of a collective
+
 Taxation without representation
+
 Commonwealth countries
+
 Scottish people want to stay than leave
+
 Immigration attitude influence their desire to leave
+
 Donald Trump 
-Regression from the global
+
+Regression from the global transnational world to move into a provincial
 
 # Wednesday February 14 (Valentine's day! <333)
 
