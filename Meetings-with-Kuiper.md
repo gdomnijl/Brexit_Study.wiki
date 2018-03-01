@@ -15,11 +15,11 @@ Find linear regression analysis for each variable and find the best p-value
 
 Look at residual plots
 
-Do a decision tree, random forest methods then trim the tree to 25
+1. Do a decision tree, random forest methods then trim the tree to 25
 
 Break into k-folds, cross validation, use 25% of testing 75% training
 
-Legging variable (prior to this switch, if there is a switch in this wave, is there a switch in this variable)
+Lagging variable (prior to this switch, if there is a switch in this wave, is there a switch in this variable)
 
 Looking at the patterns in the waves 1 
 
