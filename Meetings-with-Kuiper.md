@@ -5,12 +5,16 @@ Proportion switches
 Switch or not
 
 Chi square test for each characteristics look at matrix
+
 Run logistic regression
 
 
 Correlation analysis to select variable -> only say correlation cannot say causation
+
 Find linear regression analysis for each variable and find the best p-value
+
 Look at residual plots
+
 Do a decision tree, random forest methods then trim the tree to 25
 
 Break into k-folds, cross validation, use 25% of testing 75% training
